@@ -1,0 +1,10 @@
+# Godot cache, rebuilt when the project is first opened
+.godot/
+# test pictures, Python leftovers, finished exports
+shots/
+__pycache__/
+export/
+# settings that belong to a single computer
+tools/lokal.sh
+# plain base bodies used while building, the game does not need them
+assets/gen/*leib_*

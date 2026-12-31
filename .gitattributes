@@ -1,0 +1,8 @@
+# same bytes on every system, Windows only needs its own line ends for the start file
+* text=auto eol=lf
+*.bat text eol=crlf
+*.bin binary
+*.png binary
+*.jpg binary
+*.ogg binary
+*.ttf binary

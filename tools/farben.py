@@ -1,0 +1,11 @@
+"""Colours of the heroes, shared by figur.py and stoff.py"""
+FARB=dict(
+ riku=dict(jacke='#2b2730',hemd='#8e2430',hemd2='#c2413a',hose='#33303c',stiefel='#3a2f33',hand='#2a2126',leder='#5a3a2e',gold='#e0a850',akzent='#d8452c',akzent2='#f08a3c',futter='#7a1c22',glanz='#ff8a3c',umhang='#a22a2a',platte='#4a4450'),
+ yuna=dict(jacke='#f4f6fd',hemd='#5567b0',hemd2='#8aa2e0',hose='#e9ecf8',stiefel='#f1f3fb',hand='#dfe6f8',leder='#6b6f9a',gold='#c9d3ee',akzent='#7aa7ee',akzent2='#bcd9ff',futter='#4a5a9e',glanz='#9fe4ff',umhang='#6f8fe0',platte='#dfe8fb'),
+ shin=dict(jacke='#3a2f63',hemd='#efe9f6',hemd2='#cdbff0',hose='#2a2440',stiefel='#2f2847',hand='#26203a',leder='#4b3a55',gold='#f0c768',akzent='#8a55dc',akzent2='#c49bff',futter='#1f1a33',glanz='#d59bff',umhang='#f3eefb',platte='#6a52a8'),
+ mira=dict(jacke='#f7fafc',hemd='#27406b',hemd2='#4a78b8',hose='#26324d',stiefel='#22314f',hand='#f1f5fa',leder='#3c4a68',gold='#d8b66a',akzent='#5aa9de',akzent2='#a8def6',futter='#2a4676',glanz='#a8f0ff',umhang='#2f5a96',platte='#dbe6f2'),
+ taro=dict(jacke='#d9702c',hemd='#f2e6d2',hemd2='#f7d9a0',hose='#4a3a34',stiefel='#6d4632',hand='#4a3428',leder='#7a5038',gold='#e8c069',akzent='#b83a28',akzent2='#f6b04a',futter='#7e2f22',glanz='#ffb347',umhang='#c4472c',platte='#b98a4a'),
+ selene=dict(jacke='#2c2244',hemd='#6a3a96',hemd2='#a86ad6',hose='#241c38',stiefel='#2a2140',hand='#241b36',leder='#46305e',gold='#efd08a',akzent='#7a48c4',akzent2='#c79cf5',futter='#4a2a74',glanz='#e3b0ff',umhang='#3a2a62',platte='#5a4488'),
+ arion=dict(jacke='#f5f7f4',hemd='#2f6f6a',hemd2='#57aaa0',hose='#e6ebe8',stiefel='#dfe6e6',hand='#39504f',leder='#5d5a4a',gold='#edc56a',akzent='#3aa596',akzent2='#9be3cf',futter='#1f5a58',glanz='#a6ffe2',umhang='#2f8f84',platte='#eef3f2'),
+ mei=dict(jacke='#c98a5a',hemd='#f3ead8',hemd2='#e0c69a',hose='#6b5a4c',stiefel='#8a6242',hand='#f0d8c4',leder='#7a5238',gold='#d8b070',akzent='#7aa56a',akzent2='#c6dfae',futter='#8a6a4c',glanz='#ffe08a',umhang='#7aa56a',platte='#b98a4a'),
+ bram=dict(jacke='#5f7a8c',hemd='#e8e0d0',hemd2='#cbb890',hose='#54483e',stiefel='#6a4c38',hand='#e8c8ac',leder='#6e4c36',gold='#c8a468',akzent='#8a5a3c',akzent2='#d0b088',futter='#44382e',glanz='#ffd88a',umhang='#5a4a3c',platte='#8a8a90'))

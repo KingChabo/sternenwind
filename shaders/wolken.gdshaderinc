@@ -1,0 +1,3 @@
+uniform sampler2D wolken_t : filter_linear_mipmap, repeat_enable; global uniform vec3 wolke_hell; global uniform vec3 wolke_dunkel; global uniform vec3 him_oben; global uniform vec3 him_mitte; global uniform vec3 him_unten;
+vec4 wolken(vec3 d, float zeit) { float az = atan(d.x, -d.z) / TAU + zeit * .00035; float el = asin(clamp(d.y, -1., 1.)) / .87; if (el < .0 || el > .99) return vec4(0.); vec4 t = textureLod(wolken_t, vec2(az, 1. - el), 0.); vec3 c = mix(wolke_dunkel, wolke_hell, smoothstep(.36, .66, t.r + (t.b - .5) * .30)); c = mix(c, him_mitte, smoothstep(.30, .0, el) * .35); return vec4(c, t.a); }
+vec3 verlauf(float y) { y = max(y, 0.); return mix(mix(him_unten, him_mitte, smoothstep(0., .20, y)), him_oben, smoothstep(.12, .75, y)); }
